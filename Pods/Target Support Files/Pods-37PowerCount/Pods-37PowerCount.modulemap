@@ -1,0 +1,6 @@
+framework module Pods_37PowerCount {
+  umbrella header "Pods-37PowerCount-umbrella.h"
+
+  export *
+  module * { export * }
+}
